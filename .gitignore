@@ -1,2 +1,18 @@
-# cache and other artifacts produced by Lean's Lake build tool
-.lake/
+# Local environment and secrets
+.env
+.env.local
+
+# Runtime artifacts
+.data/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Agent-local state
+.claude/
+.gemini/
+.codex-history/
+.claude-code-history/

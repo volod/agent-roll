@@ -28,7 +28,8 @@ make scaffold TARGET=../my-repo
 ```
 
 This adds the shared `AGENTS.md`, the thin `CLAUDE.md` and `GEMINI.md`, and the owner helpers from
-`agent-py`. It never overwrites a file. Then:
+`agent-py`. It never overwrites a file. If the repository already has an `AGENTS.md`, copy the section
+[Understand the request](../scaffold/AGENTS.md#understand-the-request) into it by hand. Then:
 
 1. Replace the placeholders in `AGENTS.md` and delete what does not apply.
 2. Include `make/human.mk` in the root `Makefile` before its other targets.

@@ -3,6 +3,10 @@
 This repository holds agent setup that several projects share. It is the canonical instruction source
 for every coding agent that works here.
 
+- **Requests:** before you act on a prompt, check its goal, claims, gaps and consequences, and do not
+  agree before you checked. Ask only when a wrong guess is expensive. Otherwise act, and state what you
+  assumed. Read the full rule in [Understand the request](scaffold/AGENTS.md#understand-the-request). It is
+  kept only there, because other repositories get it from the scaffold.
 - **Git:** Do not commit, push or rewrite history unless explicitly asked.
 - **Belongs here:** a helper, rule or guide that more than one repository uses. A language-specific
   file belongs in the template of that language, such as agent-py.
